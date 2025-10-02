@@ -1,0 +1,92 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+  overflow-x: hidden; /* only for debugging */
+}
+p.explore{
+    font-size: 18px;
+    color: #0BAD9F;
+}
+
+.hero-section h1 {
+    font-size: 38px;
+    color: #1F3347;
+}
+
+.hero-section span {
+    color: #FF621F;
+}
+
+.trip-btn {
+    color: white;
+    background-color: #FF621F;
+}
+
+.plane {
+    position: absolute;
+    top: 700px;
+}
+
+.trip-book{
+    background-color: #FAF8FD;
+    width: 90%;
+    border: 1px solid #0BAD9F  ;
+}
+
+.span1, .destination {
+    color:#FF621F;
+}
+
+.span2,.attractive-p, .record,.comment{
+    color: #0BAD9F;
+}
+
+.card {
+    background-color: #FAF8FD;
+}
+
+.learn-btn {
+    background-color: #FF621F;
+    color: white;
+}
+
+.travor-p {
+    font-size: 19px;
+    color: #0BAD9F;
+}
+
+.book-btn, .subscribe-btn {
+    color: white;
+    background-color: #0BAD9F;
+}
+
+footer{
+    background-color: #FAF8FD;
+}
+
+
+
+/* HOVER EFFECT */
+
+.desktop-nav li {
+    height: 40px;
+    width: 90px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.desktop-nav li:hover {
+   
+    border-radius: 15px;
+    color: #FAF8FD;
+    background-color: #0BAD9F;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
